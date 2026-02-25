@@ -1,0 +1,20 @@
+<mat-card appearance="outlined">
+  <mat-card-header>
+    <div class="account-type">
+      <mat-icon fontIcon="account_balance_wallet_outline"></mat-icon>
+      <mat-chip-set>
+        <mat-chip color="primary">{{ accountType }}</mat-chip>
+      </mat-chip-set>
+    </div>
+    <div class="account-detail">
+      <mat-card-title class="mat-headline-6 bold">{{ accountAlias }}</mat-card-title>
+      <mat-card-subtitle class="mat-subtitle-2">*****1234</mat-card-subtitle>
+    </div>
+  </mat-card-header>
+  <mat-card-content>
+    <span class="mat-headline-5 bold balance">{{ accountBalance | currency: '$' }}</span>
+  </mat-card-content>
+  <mat-card-footer>
+    <span class="mat-subtitle-1 last-trx-date">Last: {{ accountLasTransactionDate | date:'dd/MM/YYYY' }}</span>
+  </mat-card-footer>
+</mat-card>

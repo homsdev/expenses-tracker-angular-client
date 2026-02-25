@@ -1,0 +1,27 @@
+.accounts-overview-container {
+  display: flex;
+  margin: 1rem 2rem;
+  border-radius: 5px;
+  border: 1px solid lightgray;
+  padding: 1rem;
+  flex-direction: column;
+}
+
+.accounts-overview-title {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+
+  h1 {
+    font-weight: bold;
+  }
+}
+
+.accounts-overview-content {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+

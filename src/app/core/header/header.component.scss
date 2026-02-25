@@ -1,0 +1,13 @@
+@use '@angular/material' as mat;
+
+.spacer {
+  flex: 1 1 auto;
+}
+
+.logo {
+  background: mat.get-color-from-palette(mat.$indigo-palette, 500);
+  margin-right: 0.3rem;
+  padding: .2rem .3rem;
+  color: mat.get-color-from-palette(mat.$grey-palette, 50);
+  border-radius: 10%;
+}
